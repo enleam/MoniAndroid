@@ -1,0 +1,44 @@
+# Claves privadas de firma
+*.jks
+*.keystore
+/moni-release
+keystore.properties
+key.properties
+
+# Configuracion local
+local.properties
+.env
+.env.*
+!.env.example
+
+# Android Studio e IntelliJ IDEA
+.idea/
+*.iml
+.navigation/
+captures/
+
+# Gradle y Kotlin
+.gradle/
+.kotlin/
+**/build/
+
+# Archivos generados de Android
+/app/release/
+*.apk
+*.aab
+.externalNativeBuild/
+.cxx/
+
+# Copias de seguridad y bases de datos
+*.moni
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Archivos temporales y del sistema operativo
+*.log
+.DS_Store
+Thumbs.db
